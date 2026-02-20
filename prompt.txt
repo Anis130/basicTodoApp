@@ -1,0 +1,28 @@
+We wil create Todo app using php ran by wampserver and mysql
+
+the wampserver setup is done, everything is working, database is created with these infos :
+database name : todolistdb
+1st table user : id, username, pwd
+2nd table todo : id, todo, date ( type date ), finished ( type boolean )
+
+our goal :
+- login page: with username and pwd input fields
+- todo page: that lists the current avaible todos
+- currently, you just need to login and lists the todos, aka, all avaible todos in database, not the logged in user specific ones
+- using MVC architecture, and OOP
+
+what we are gona do :
+- in wamp WWW folder we created Todo APP folder, with index.php file
+- create 3 folders inside Todo APP folder ( same level as index.php file )
+- inside Modal folder, we are gona have files for : userModal ( holds the functions for logging in and creating a new user ), todoModal ( holds the functions for todo crud operations ( get, add, delete, update)), 3rd file dbConnect
+- inside Controller, we are gona have classes for user and todo
+- insde View, we are gona have display html files, css and javascript
+
+
+don't give any code, analyze the app needs, lists the flaws ( principle, logic .. etc ). spot any potential inconsistencies
+
+some questions :
+- briefly explain, how the view is gona comunicate with controller ? controller is gona hold classes that gold the functions comunicating / use modal functions, where do we initialze each class instance
+- do we delete index.php or keep it ?
+- do not use sessions for now
+- lists what files we are gona have in view ? ( needs include : sign in and sign up page, todo page with adding, each todo has 2 buttons, update and delete )
